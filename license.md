@@ -177,4 +177,4 @@ simply how these tools work in practice.
 
 ---
 
-*7-days-to-die-utility-pack · Updated 2026-12-30 · Shared under the MIT License*
+*7-days-to-die-utility-pack · Updated 2026-12-31 · Shared under the MIT License*
